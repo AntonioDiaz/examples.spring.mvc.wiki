@@ -3,4 +3,5 @@
 **[[2. HelloForm|02.-HelloForm]]**  
 **[[3. HelloSecurity|03.-HelloSecurity]]**  
 **[[4. HelloPrint|04.-HelloPrint]]**  
-**[[5. HelloTiles|05.-HelloTiles]]**    
+**[[5. HelloTiles|05.-HelloTiles]]**
+**[[6. HelloObjectify|06.-HelloObjectify]]**    
