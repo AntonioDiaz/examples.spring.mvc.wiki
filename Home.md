@@ -6,4 +6,4 @@
 **[[5. HelloTiles|05.-HelloTiles]]**  
 **[[6. HelloObjectify|06.-HelloObjectify]]**  
 **[[7. HelloMailGAE|07.-HelloMailGAE]]**  
-**[[8. HelloJPA|07.-HelloJPA]]**  
+**[[8. HelloJPA|08.-HelloJPA]]**  
