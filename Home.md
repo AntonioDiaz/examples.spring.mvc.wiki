@@ -7,3 +7,5 @@
 **[[6. HelloObjectify|06.-HelloObjectify]]**  
 **[[7. HelloMailGAE|07.-HelloMailGAE]]**  
 **[[8. HelloJPA|08.-HelloJPA]]**  
+**[[9. HelloTesting|09.-HelloTesting]]**  
+**[[10. HelloRestFullServer|10.-HelloRestFullServer]]**  
